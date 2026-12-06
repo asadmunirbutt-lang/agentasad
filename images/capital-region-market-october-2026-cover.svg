@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="October 2026 Capital Region housing numbers: median price $350K, 2,747 homes for sale, 3.1 months of supply">
+<rect width="800" height="440" fill="#0f1420"/>
+<g font-family="Roboto,Arial,sans-serif">
+<text x="60" y="78" font-size="34" font-weight="700" fill="#eef2f7">Capital Region market, October 2026</text>
+<g fill="#141c2e" stroke="#1e2d47" stroke-width="2"><rect x="60" y="130" width="210" height="190" rx="10"/><rect x="295" y="130" width="210" height="190" rx="10"/><rect x="530" y="130" width="210" height="190" rx="10"/></g>
+<g font-size="52" font-weight="700" fill="#d4a853"><text x="80" y="215">$350K</text><text x="315" y="215">2,747</text><text x="550" y="215">3.1</text></g>
+<g font-size="20" fill="#eef2f7"><text x="80" y="256">Median price</text><text x="315" y="256">Homes for sale</text><text x="550" y="256">Months of supply</text></g>
+<g font-size="18" fill="#b8c8d8"><text x="80" y="290">+2.3% vs. Oct 2025</text><text x="315" y="290">+13.2% vs. Oct 2025</text><text x="550" y="290">2.7 a year ago</text></g>
+<text x="60" y="390" font-size="20" fill="#b8c8d8">Greater Capital Association of Realtors (GCAR) data</text></g>
+</svg>
