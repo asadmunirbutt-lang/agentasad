@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="Line chart of 30-year mortgage rates rising from 6.19% to 7.21% in 2026">
+<rect width="800" height="440" fill="#0f1420"/>
+<g stroke="#1e2d47" stroke-width="1"><line x1="60" x2="760" y1="120" y2="120"/><line x1="60" x2="760" y1="220" y2="220"/><line x1="60" x2="760" y1="320" y2="320"/></g>
+<g font-family="Roboto,Arial,sans-serif" font-size="18" fill="#7a8ba3"><text x="50" y="126" text-anchor="end">7.5%</text><text x="50" y="226" text-anchor="end">6.5%</text><text x="50" y="326" text-anchor="end">5.5%</text></g>
+<polyline fill="none" stroke="#d4a853" stroke-width="5" stroke-linejoin="round" points="70,251 150,254 260,272 470,204 560,199 600,194 640,175 680,167 720,142 750,149"/>
+<circle cx="70" cy="251" r="8" fill="#d4a853"/><circle cx="750" cy="149" r="8" fill="#d4a853"/>
+<g font-family="Roboto,Arial,sans-serif" font-weight="700" fill="#eef2f7"><text x="70" y="232" font-size="24">6.19%</text><text x="750" y="128" font-size="24" text-anchor="end">7.21%</text>
+<text x="60" y="70" font-size="34">Mortgage rates in 2026</text></g>
+<text x="60" y="390" font-family="Roboto,Arial,sans-serif" font-size="20" fill="#b8c8d8">30-year fixed, Freddie Mac · Capital Region buyer costs</text>
+</svg>

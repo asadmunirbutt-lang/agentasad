@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-label="Bar chart of 2026 median home prices by Capital Region county">
+<rect width="800" height="440" fill="#0f1420"/>
+<g font-family="Roboto,Arial,sans-serif"><text x="60" y="70" font-size="34" font-weight="700" fill="#eef2f7">Capital Region prices, 2026</text>
+<g font-size="20" fill="#b8c8d8"><text x="60" y="137">Saratoga Co.</text><text x="60" y="197">Albany Co.</text><text x="60" y="257">Rensselaer Co.</text><text x="60" y="317">Schenectady Co.</text></g>
+<g fill="#d4a853"><rect x="230" y="116" width="440" height="30" rx="4"/><rect x="230" y="176" width="317" height="30" rx="4"/><rect x="230" y="236" width="279" height="30" rx="4"/><rect x="230" y="296" width="277" height="30" rx="4"/></g>
+<g font-size="20" font-weight="700" fill="#eef2f7"><text x="680" y="138">$500K</text><text x="557" y="198">$360K</text><text x="519" y="258">$317K</text><text x="517" y="318">$315K</text></g>
+<text x="60" y="390" font-size="20" fill="#b8c8d8">Median sale price, Jan to Oct 2026 · GCAR</text></g>
+</svg>
