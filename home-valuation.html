@@ -127,20 +127,33 @@ redirect_from:
           <h2 style="color: var(--color-heading); font-size: 24px; margin-bottom: 8px;">Request Your Free Home Valuation</h2>
           <p style="color: var(--color-text); font-size: 14px; margin-bottom: 28px;">Fill in your property details and Asad will contact you within 24 hours with a personalized market analysis.</p>
 
-          <form action="mailto:amb@grscorp.us" method="post" enctype="text/plain" style="display: grid; gap: 18px;">
+          <!-- Success / error banners (shown by @formspree/ajax) -->
+          <div data-fs-success style="display:none; background:#1a3c2a; border:1px solid #2d6b4a; border-radius:8px; padding:28px 24px; text-align:center; margin-bottom:18px;">
+            <div style="font-size:2em; margin-bottom:10px;">✓</div>
+            <h3 style="color:#4ade80; margin-bottom:10px;">Request Received!</h3>
+            <p style="color:#a7f3d0; margin:0;">Thank you! Asad will reach out within 24 hours with your personalized market analysis.</p>
+          </div>
+          <div data-fs-error style="display:none; background:#3c1a1a; border:1px solid #6b2d2d; border-radius:8px; padding:14px 20px; text-align:center; margin-bottom:18px;">
+            <p style="color:#fca5a5; margin:0;">Something went wrong. Please try again or call Asad directly.</p>
+          </div>
+
+          <form id="valuation-form" style="display: grid; gap: 18px;">
             <div class="row g-3">
               <div class="col-sm-6">
                 <label style="color: var(--color-text); font-size: 13px; font-weight: 600; letter-spacing: 0.5px; display: block; margin-bottom: 6px;">First Name *</label>
-                <input type="text" name="first_name" required style="width:100%; background: var(--color-bg-2); border: 1px solid var(--color-border); border-radius: 6px; padding: 12px 14px; color: var(--color-heading); font-size: 14px; outline: none;">
+                <input type="text" name="first_name" required data-fs-field style="width:100%; background: var(--color-bg-2); border: 1px solid var(--color-border); border-radius: 6px; padding: 12px 14px; color: var(--color-heading); font-size: 14px; outline: none;">
+                <span data-fs-error="first_name" style="color:#fca5a5; font-size:12px;"></span>
               </div>
               <div class="col-sm-6">
                 <label style="color: var(--color-text); font-size: 13px; font-weight: 600; letter-spacing: 0.5px; display: block; margin-bottom: 6px;">Last Name *</label>
-                <input type="text" name="last_name" required style="width:100%; background: var(--color-bg-2); border: 1px solid var(--color-border); border-radius: 6px; padding: 12px 14px; color: var(--color-heading); font-size: 14px; outline: none;">
+                <input type="text" name="last_name" required data-fs-field style="width:100%; background: var(--color-bg-2); border: 1px solid var(--color-border); border-radius: 6px; padding: 12px 14px; color: var(--color-heading); font-size: 14px; outline: none;">
+                <span data-fs-error="last_name" style="color:#fca5a5; font-size:12px;"></span>
               </div>
             </div>
             <div>
               <label style="color: var(--color-text); font-size: 13px; font-weight: 600; letter-spacing: 0.5px; display: block; margin-bottom: 6px;">Property Address *</label>
-              <input type="text" name="address" required placeholder="123 Main St, Latham, NY 12110" style="width:100%; background: var(--color-bg-2); border: 1px solid var(--color-border); border-radius: 6px; padding: 12px 14px; color: var(--color-heading); font-size: 14px; outline: none;">
+              <input type="text" name="address" required placeholder="123 Main St, Latham, NY 12110" data-fs-field style="width:100%; background: var(--color-bg-2); border: 1px solid var(--color-border); border-radius: 6px; padding: 12px 14px; color: var(--color-heading); font-size: 14px; outline: none;">
+              <span data-fs-error="address" style="color:#fca5a5; font-size:12px;"></span>
             </div>
             <div class="row g-3">
               <div class="col-sm-4">
@@ -176,7 +189,8 @@ redirect_from:
             <div class="row g-3">
               <div class="col-sm-6">
                 <label style="color: var(--color-text); font-size: 13px; font-weight: 600; letter-spacing: 0.5px; display: block; margin-bottom: 6px;">Email *</label>
-                <input type="email" name="email" required style="width:100%; background: var(--color-bg-2); border: 1px solid var(--color-border); border-radius: 6px; padding: 12px 14px; color: var(--color-heading); font-size: 14px; outline: none;">
+                <input type="email" name="email" required data-fs-field style="width:100%; background: var(--color-bg-2); border: 1px solid var(--color-border); border-radius: 6px; padding: 12px 14px; color: var(--color-heading); font-size: 14px; outline: none;">
+                <span data-fs-error="email" style="color:#fca5a5; font-size:12px;"></span>
               </div>
               <div class="col-sm-6">
                 <label style="color: var(--color-text); font-size: 13px; font-weight: 600; letter-spacing: 0.5px; display: block; margin-bottom: 6px;">Phone</label>
@@ -187,9 +201,15 @@ redirect_from:
               <label style="color: var(--color-text); font-size: 13px; font-weight: 600; letter-spacing: 0.5px; display: block; margin-bottom: 6px;">Additional Notes</label>
               <textarea name="notes" rows="3" placeholder="Recent renovations, updates, unique features..." style="width:100%; background: var(--color-bg-2); border: 1px solid var(--color-border); border-radius: 6px; padding: 12px 14px; color: var(--color-heading); font-size: 14px; outline: none; resize: vertical;"></textarea>
             </div>
-            <button type="submit" class="btn-cta" style="width: 100%; font-size: 16px; padding: 14px; cursor: pointer; border: none;">Get My Free Valuation</button>
+            <button type="submit" data-fs-submit-btn class="btn-cta" style="width: 100%; font-size: 16px; padding: 14px; cursor: pointer; border: none;">Get My Free Valuation</button>
             <p style="color: var(--color-text); font-size: 12px; text-align: center; margin: 0;">Your information is never sold or shared. This is a free service with no obligation.</p>
           </form>
+
+          <script>
+            window.formspree = window.formspree || function () { (formspree.q = formspree.q || []).push(arguments); };
+            formspree('initForm', { formElement: '#valuation-form', formId: 'mvkrlkpg' });
+          </script>
+          <script src="https://unpkg.com/@formspree/ajax@1" defer></script>
         </div>
       </div>
 
